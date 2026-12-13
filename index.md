@@ -115,6 +115,10 @@ layout: default
     <p>Meine erste Sinneskrise und was ich gelernt habe</p>
   </a>
 
+  <a href="/Bahia.md/" class="tile tile-tagebuch">
+     <h3>Bahia</h3>
+     <p>Alleine Reisen</p>
+  </a>
 </div>
 
 # Emotionale Beiträge
