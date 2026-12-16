@@ -110,15 +110,15 @@ layout: default
     <p>Tagebucheinträge - Mal täglich mal auch nicht</p>
   </a>
 
-   <a href="/AltesNotizheft.md/" class="tile tile-tagebuch">
+  <a href="/AltesNotizheft.md/" class="tile tile-tagebuch">
     <h3>Erstes Tagebuch</h3>
     <p>Meine erste Sinneskrise und was ich gelernt habe</p>
   </a>
 
-   <a href="/Bahia.md/" class="tile tile-tagebuch">
-     <h3>Bahia</h3>
-     <p>Alleine Reisen</p>
-   </a>
+  <a href="/Bahia.md/" class="tile tile-tagebuch">
+    <h3>Bahia</h3>
+    <p>Alleine Reisen</p>
+  </a>
 </div>
 
 # Emotionale Beiträge
